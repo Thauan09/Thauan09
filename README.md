@@ -1,4 +1,4 @@
-## Olá, me chamo Francisco, mas todo mundo me chama de Thauan
+## Olá, me chamo Thauan
 
 Criando, mudando e construindo ao lado de vocês do GitHub
 
